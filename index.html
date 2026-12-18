@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Yogesh Ingale — Pune real estate consultant for buying, selling, renting and property investment across Pune and nearby towns.">
+  <title>Yogesh Ingale | Pune Real Estate Consultant</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="topbar"><div class="container topbar-inner"><span>PROPERTY CONSULTING • PUNE, MAHARASHTRA</span><span>Personal guidance. Clear communication. Better property decisions.</span></div></div>
+  <header class="header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#home" aria-label="Yogesh Ingale home"><span class="brand-mark">YI</span><span><b>YOGESH INGALE</b><small>REAL ESTATE CONSULTANT</small></span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+      <nav id="mainNav">
+        <a href="#home">Home</a><a href="#services">Services</a><a href="#properties">Properties</a><a href="#locations">Locations</a><a href="#about">About</a><a href="#contact" class="nav-cta">Let's Talk <span>↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-grid"></div>
+      <div class="container hero-content">
+        <div class="hero-copy">
+          <div class="eyebrow"><i></i> YOUR PROPERTY JOURNEY, MADE CLEARER</div>
+          <h1>Find a place<br>to <em>belong.</em></h1>
+          <p class="hero-lead">Thoughtful property guidance across Pune — whether you're looking to buy, sell, rent or explore your next investment.</p>
+          <div class="hero-actions"><a href="#properties" class="btn btn-primary">Explore properties <span>↗</span></a><a href="#contact" class="text-link">Speak with a consultant <span>→</span></a></div>
+          <div class="hero-proof"><div class="avatar-stack"><span>YI</span><span>🏡</span><span>📍</span></div><div><b>Local knowledge, personal attention</b><small>Residential • Commercial • Land</small></div></div>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-image"><div class="image-shade"></div><div class="image-caption"><span>THE PUNE PROPERTY GUIDE</span><b>Make your next move<br>with confidence.</b></div></div>
+          <div class="floating-card"><span class="float-icon">⌖</span><div><b>Local expertise</b><small>Pune & nearby communities</small></div><span class="float-arrow">↗</span></div>
+          <div class="vertical-label">BUY • SELL • RENT • INVEST</div>
+        </div>
+      </div>
+      <div class="container search-container">
+        <form id="quickSearch" class="quick-search">
+          <div class="search-heading"><span class="search-icon">⌕</span><div><b>What are you looking for?</b><small>Start with your property requirement</small></div></div>
+          <label>I'm looking to<select id="searchType"><option value="All">Any service</option><option>Buy</option><option>Rent</option><option>Commercial</option></select></label>
+          <label>Property type<select id="searchProperty"><option value="All">Any type</option><option>1 BHK</option><option>2 BHK</option><option>3 BHK</option><option>Plot</option><option>Commercial</option></select></label>
+          <label>Preferred location<select id="searchLocation"><option value="All">Across Pune</option></select></label>
+          <button class="btn btn-dark" type="submit">Find options <span>→</span></button>
+        </form>
+      </div>
+    </section>
+
+    <section class="stats-strip"><div class="container stats-grid"><div><b>01</b><span>Personalised<br>consultation</span></div><div><b>02</b><span>Locality-first<br>property search</span></div><div><b>03</b><span>Clear and timely<br>communication</span></div><div><b>04</b><span>Support through<br>your next steps</span></div></div></section>
+
+    <section class="section services-section" id="services">
+      <div class="container">
+        <div class="section-head"><div><span class="eyebrow dark-eye">WHAT I CAN HELP WITH</span><h2>Property decisions,<br><em>made simpler.</em></h2></div><p>From the first conversation to a site visit and beyond, get practical assistance based on your budget, preferred location and goals.</p></div>
+        <div class="service-grid">
+          <article class="service-card"><span class="service-no">01 / BUY</span><div class="service-icon">⌂</div><h3>Buy a property</h3><p>Explore homes and plots that match your budget, lifestyle and preferred neighbourhood.</p><a href="#contact">Discuss buying <b>↗</b></a></article>
+          <article class="service-card featured"><span class="service-no">02 / SELL</span><div class="service-icon">↗</div><h3>Sell with clarity</h3><p>Present your property to relevant prospective buyers and coordinate enquiries and visits.</p><a href="#contact">Discuss selling <b>↗</b></a></article>
+          <article class="service-card"><span class="service-no">03 / RENT</span><div class="service-icon">⌑</div><h3>Rent or lease</h3><p>Connect owners and tenants for residential and commercial rental requirements.</p><a href="#contact">Discuss renting <b>↗</b></a></article>
+          <article class="service-card"><span class="service-no">04 / INVEST</span><div class="service-icon">▥</div><h3>Explore investment</h3><p>Compare locations and property options while keeping due diligence at the centre.</p><a href="#contact">Discuss options <b>↗</b></a></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section property-section" id="properties">
+      <div class="container">
+        <div class="section-head"><div><span class="eyebrow dark-eye">PROPERTY DISCOVERY</span><h2>Explore featured<br><em>opportunities.</em></h2></div><p>Use the filters to browse sample property cards. Availability, prices and specifications must be confirmed before any decision.</p></div>
+        <div class="filter-row"><div class="filter-tabs" id="propertyTabs"><button class="active" data-filter="All">All properties</button><button data-filter="Buy">For sale</button><button data-filter="Rent">For rent</button><button data-filter="Commercial">Commercial</button></div><span id="resultCount">Showing 6 sample listings</span></div>
+        <div class="property-grid" id="propertyGrid"></div>
+        <p class="sample-note">*Illustrative sample listings for website demonstration only. These are not verified live properties or current market quotations.</p>
+      </div>
+    </section>
+
+    <section class="location-section section" id="locations">
+      <div class="container">
+        <div class="section-head"><div><span class="eyebrow">LOCAL KNOWLEDGE</span><h2>Explore Pune,<br><em>area by area.</em></h2></div><p>From established city neighbourhoods to growing towns and village communities across Pune district, start your search in the right place.</p></div>
+        <div class="location-layout">
+          <div class="location-panel">
+            <div class="location-search"><span>⌕</span><input id="locationSearch" type="search" placeholder="Search an area, town or village..." aria-label="Search locations"></div>
+            <div class="location-tabs" id="locationTabs"><button class="active" data-region="All">All areas</button><button data-region="East Pune">East</button><button data-region="West Pune">West</button><button data-region="South Pune">South</button><button data-region="Central Pune">Central</button><button data-region="Pune District">District</button></div>
+            <div class="location-list" id="locationList"></div>
+            <p class="location-foot">Location directory includes selected localities, towns and villages in Pune district; it is not an exhaustive official village register.</p>
+          </div>
+          <div class="map-panel">
+            <div class="map-label"><span class="map-pin">⌖</span><div><b>Pune & surrounding region</b><small>Explore the wider service area</small></div></div>
+            <iframe title="Map of Pune and surrounding region" src="https://www.openstreetmap.org/export/embed.html?bbox=73.55%2C18.25%2C74.15%2C18.75&layer=mapnik&marker=18.5204%2C73.8567" loading="lazy"></iframe>
+            <div class="map-hint">Map courtesy of OpenStreetMap • Use map controls to zoom and explore</div>
+            <a class="map-link" href="https://www.openstreetmap.org/?mlat=18.5204&mlon=73.8567#map=11/18.5204/73.8567" target="_blank" rel="noopener">Open larger map ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="about-section section" id="about">
+      <div class="container about-grid">
+        <div class="about-art"><div class="about-big">YI</div><div class="about-stamp">PUNE<br>PROPERTY<br>CONSULTING</div><div class="about-caption">A local approach<br>to real estate.</div></div>
+        <div class="about-copy"><span class="eyebrow dark-eye">A MORE PERSONAL APPROACH</span><h2>Hello, I'm<br><em>Yogesh Ingale.</em></h2><p class="about-lead">Your property consultant in Pune.</p><p>I help people navigate property requirements with a focus on listening first, understanding the location and budget, and communicating clearly at every step.</p><p>Whether you're exploring a first home, looking for a tenant, selling a property or comparing localities, let's begin with a conversation about what matters to you.</p>
+          <div class="principles"><div><b>01</b><span>Understand your needs</span></div><div><b>02</b><span>Shortlist relevant options</span></div><div><b>03</b><span>Coordinate visits & follow-ups</span></div><div><b>04</b><span>Encourage proper due diligence</span></div></div>
+          <a class="btn btn-primary" href="#contact">Get in touch <span>↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="process-section section">
+      <div class="container"><div class="section-head"><div><span class="eyebrow dark-eye">HOW IT WORKS</span><h2>From search to<br><em>site visit.</em></h2></div><p>A simple, transparent process helps keep your property search organised and focused.</p></div>
+        <div class="process-grid"><div class="process-step"><span>01</span><h3>Tell me your needs</h3><p>Share your budget, preferred locations, property type and timeline.</p></div><div class="process-step"><span>02</span><h3>Shortlist options</h3><p>Review relevant properties and clarify important details with the owner or authorised representative.</p></div><div class="process-step"><span>03</span><h3>Arrange a visit</h3><p>Coordinate a convenient site visit and note your questions and observations.</p></div><div class="process-step"><span>04</span><h3>Move forward carefully</h3><p>Discuss terms in advance and obtain appropriate legal and document verification.</p></div></div>
+      </div>
+    </section>
+
+    <section class="contact-section section" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-copy"><span class="eyebrow">LET'S START A CONVERSATION</span><h2>Your next property<br>move starts <em>here.</em></h2><p>Share a few details and I'll know how to guide the next conversation. No pressure — just a useful starting point.</p>
+          <div class="contact-detail"><span>⌖</span><div><small>AREA OF SERVICE</small><b>Pune, Maharashtra, India</b></div></div>
+          <div class="contact-detail"><span>◷</span><div><small>CONSULTATION</small><b>By appointment / prior confirmation</b></div></div>
+          <div class="contact-detail"><span>✉</span><div><small>EMAIL / PHONE</small><b>Update your contact details in script.js</b></div></div>
+        </div>
+        <form class="contact-form" id="contactForm">
+          <div class="form-title"><b>Tell me what you're looking for</b><span>All fields marked * are required.</span></div>
+          <div class="form-row"><label>Your name *<input name="name" required placeholder="Full name"></label><label>Phone number *<input name="phone" required inputmode="tel" pattern="[0-9+() -]{8,}" placeholder="+91"></label></div>
+          <div class="form-row"><label>I'm interested in *<select name="interest" required><option value="">Select service</option><option>Buying a property</option><option>Selling a property</option><option>Renting a property</option><option>Commercial property</option><option>Land / plot</option><option>Property consultation</option></select></label><label>Budget range<select name="budget"><option>Not decided</option><option>Below ₹30 lakh</option><option>₹30–50 lakh</option><option>₹50–80 lakh</option><option>₹80 lakh–₹1.5 crore</option><option>Above ₹1.5 crore</option></select></label></div>
+          <label>Preferred location<input name="location" placeholder="e.g. Kharadi, Wagholi, Baner"></label>
+          <label>Tell me more<textarea name="message" rows="4" placeholder="Property type, timeline, requirements..."></textarea></label>
+          <button class="btn btn-primary form-submit" type="submit">Prepare enquiry <span>↗</span></button>
+          <p class="form-message" id="formMessage" aria-live="polite"></p>
+          <small class="privacy-note">This demo form prepares an enquiry message on your device. It does not send or store personal information.</small>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer class="footer"><div class="container footer-main"><a class="brand footer-brand" href="#home"><span class="brand-mark">YI</span><span><b>YOGESH INGALE</b><small>REAL ESTATE CONSULTANT</small></span></a><p>Local insight. Clear conversations.<br>Property guidance across Pune.</p><div class="footer-links"><a href="#services">Services</a><a href="#properties">Properties</a><a href="#locations">Locations</a><a href="#contact">Contact</a></div></div><div class="container footer-bottom"><span>© <span id="year"></span> Yogesh Ingale. All rights reserved.</span><span>Property details and availability are subject to verification.</span></div></footer>
+  <a href="#contact" class="floating-contact" aria-label="Contact Yogesh">✉</a>
+  <script src="script.js"></script>
+</body>
+</html>
